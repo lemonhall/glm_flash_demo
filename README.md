@@ -227,3 +227,7 @@ A: 说明该 Token 已有请求正在处理。等待当前请求完成后再发�
 ### Q: 支持多少并发？
 
 A: 每个 Token 同时只能处理 1 个请求。但不同用户（不同 Token）可以并发。
+
+---
+
+> **License notice (2026-12-20):** this repository is licensed under the **MIT + NO CLAUDE License (MITNC-1.0)** — see [LICENSE](LICENSE). It supersedes earlier license statements in this README. Third-party components keep their original licenses. Upstream license: https://github.com/the-shop/mitnc
